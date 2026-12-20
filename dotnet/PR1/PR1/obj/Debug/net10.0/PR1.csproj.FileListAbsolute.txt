@@ -1,0 +1,16 @@
+C:\Users\student\Desktop\MV\PR1\PR1\bin\Debug\net10.0\PR1.exe
+C:\Users\student\Desktop\MV\PR1\PR1\bin\Debug\net10.0\PR1.deps.json
+C:\Users\student\Desktop\MV\PR1\PR1\bin\Debug\net10.0\PR1.runtimeconfig.json
+C:\Users\student\Desktop\MV\PR1\PR1\bin\Debug\net10.0\PR1.runtimeconfig.dev.json
+C:\Users\student\Desktop\MV\PR1\PR1\bin\Debug\net10.0\PR1.dll
+C:\Users\student\Desktop\MV\PR1\PR1\bin\Debug\net10.0\PR1.pdb
+C:\Users\student\Desktop\MV\PR1\PR1\obj\Debug\net10.0\PR1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\Desktop\MV\PR1\PR1\obj\Debug\net10.0\PR1.AssemblyInfoInputs.cache
+C:\Users\student\Desktop\MV\PR1\PR1\obj\Debug\net10.0\PR1.AssemblyInfo.cs
+C:\Users\student\Desktop\MV\PR1\PR1\obj\Debug\net10.0\PR1.csproj.CoreCompileInputs.cache
+C:\Users\student\Desktop\MV\PR1\PR1\obj\Debug\net10.0\PR1.dll
+C:\Users\student\Desktop\MV\PR1\PR1\obj\Debug\net10.0\refint\PR1.dll
+C:\Users\student\Desktop\MV\PR1\PR1\obj\Debug\net10.0\PR1.pdb
+C:\Users\student\Desktop\MV\PR1\PR1\obj\Debug\net10.0\PR1.genruntimeconfig.cache
+C:\Users\student\Desktop\MV\PR1\PR1\obj\Debug\net10.0\ref\PR1.dll
+C:\Users\student\Desktop\MV\PR1\PR1\obj\Debug\net10.0\PR1.csproj.Up2Date
