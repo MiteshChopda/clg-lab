@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="">
+        Name : <input type="text" name="nm" id="nm">
+        <br>
+        Mo. Number: <input type="number" name="nmbr" id="nmbr">
+        <br>
+        <input type="submit" value="submit">
+    </form>
+    <script>
+        let form = document.forms[0]
+        form.addEventListener("submit", (e) => {
+            e.preventDefault()
+            let nm = document.querySelector('[name="nm"]').value.trim()
+            let nmbr = document.querySelector('[name="nmbr"]').value.trim()
+
+            let nmPattern = /^[a-z A-Z]{3,25}$/
+            let nmbrPattern = /^[6-9][0-9]{9}$/
+
+            if (!nmPattern.test(nm)) {
+                document.write("Enter valid Name!")
+            }else if (!nmbrPattern.test(nmbr)) {
+                document.write("Enter valid Number!")
+            }else{
+                document.write("Form submitted.")
+            }
+        })
+    </script>
+</body>
+</html>
